@@ -81,13 +81,15 @@ I'm **Mohsin Ali**, a developer and cybersecurity enthusiast passionate about pr
 <td width="50%">
 <h3>🎵 Music Player Simulation</h3>
 <p>A lightweight,CLI based, and modular Music Player Simulation. </p>
-<a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY.git">
+<a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY/FIRST SEMESTER.git">
+  
 <strong>Tech:</strong> C
 </td>
 <td width="50%">
-<h3>🐧 Linux Automation Scripts</h3>
-<p>Scripts for system information, log parsing, and automated backups.</p>
-<strong>Tech:</strong> Linux, Bash
+<h3>🔴🟡 Connect 4 Game</h3>
+<p>A clean,CLI modular, and responsive implementation of the classic **Connect 4** strategy board game. Designed with separation of concerns between core game logic, win-detection algorithms, and the user interface, making it easy to play, extend, or integrate an AI opponent.</p>
+<a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY/SECOND SEMESTER.git">
+<strong>Tech:</strong> C++
 </td>
 </tr>
 
