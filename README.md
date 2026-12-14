@@ -80,13 +80,13 @@ I am **Mohsin Ali**, a developer and cybersecurity enthusiast focused on low-lev
       <h3>🎵 Music Player Simulation</h3>
       <p>A lightweight, CLI-based, and modular music player simulation modeling playback state and queue flow.</p>
       <p><strong>Tech:</strong> C</p>
-      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY/FIRST%20SEMESTER.git">View Repository &rarr;</a>
+      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY/FIRST SEMESTER.git">View Repository &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔴🟡 Connect 4 Game</h3>
       <p>A clean, CLI-based implementation of <strong>Connect 4</strong> separating board state, win-detection logic, and turn flow for easy extension or AI integration.</p>
       <p><strong>Tech:</strong> C++</p>
-      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY/SECOND%20SEMESTER.git">View Repository &rarr;</a>
+      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY/SECOND SEMESTER.git">View Repository &rarr;</a>
     </td>
   </tr>
   <tr>
