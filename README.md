@@ -107,3 +107,21 @@ I am **Mohsin Ali**, a developer and cybersecurity enthusiast focused on low-lev
       <p>Hands-on implementations of arrays, stacks, queues, and foundational sorting algorithms.</p>
       <p><strong>Tech:</strong> C++</p>
     </td>
+
+
+
+## 🎓 Certifications & Licenses
+
+### 🔐 Cybersecurity & Incident Response
+- 🛡️ **HACKTHEWEB CTF** — *Peshawar Pentester* (Dec 2026) · ID: `HTW26-3PTX-NBGF` *(verify)*
+- 🚨 **Sound the Alarm: Detection and Response** — *Google* (Nov 2026) · Skills: `tcpdump`, `Wireshark`
+- 🧩 **Assets, Threats, and Vulnerabilities** — *Google* (Sep 2026)
+- 🌐 **Connect and Protect: Networks and Network Security** — *Google* (Oct 2025)
+- ⚠️ **Play It Safe: Manage Security Risks** — *Google* (Jun 2025)
+- 🏛️ **Foundations of Cybersecurity** — *Google* (May 2025)
+
+### ⚙️ DevOps, Programming & Competitions
+- 🐳 **Docker** — *Udemy* (Oct 2026) · Skills: `Docker`, `Microservices`
+- 🏆 **Certificate of Participation in Unstop Quizverse 2026** — *Unstop* (Oct 2026)
+- 💻 **Introduction to Programming Using HTML and CSS** — *SoloLearn* (Jun 2022)
+- 🐧 **Tools of the Trade: Linux and SQL** — *Google* (Jul 2026) · Skills: `Linux`, `SQL`
