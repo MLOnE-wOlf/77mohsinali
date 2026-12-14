@@ -79,9 +79,10 @@ I'm **Mohsin Ali**, a developer and cybersecurity enthusiast passionate about pr
 <table>
 <tr>
 <td width="50%">
-<h3>🔐 Cybersecurity Toolkit</h3>
-<p>Exploring cybersecurity utilities, Linux tools, and virtual machine-based security labs.</p>
-<strong>Tech:</strong> Linux, Python
+<h3>🎵 Music Player Simulation</h3>
+<p>A lightweight,CLI based, and modular Music Player Simulation. </p>
+<a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY.git">
+<strong>Tech:</strong> C
 </td>
 <td width="50%">
 <h3>🐧 Linux Automation Scripts</h3>
