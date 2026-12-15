@@ -100,6 +100,7 @@ I am **Mohsin Ali**, a developer and cybersecurity enthusiast focused on low-lev
       <p>The **Student Result Portal** is a desktop-based application developed using **Java and Java Swing**. It is designed to simplify the process of managing and accessing student academic results through a user-friendly graphical interface.
 </p>
       <p><strong>Tech:</strong> JAVA, JAVA Swing</p>
+      <a href="https://github.com/MLOnE-wOlf/SDA.git">View Project &rarr;</a>
     </td>
   </tr>
   <tr>
