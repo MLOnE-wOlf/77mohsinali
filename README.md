@@ -80,13 +80,13 @@ I am **Mohsin Ali**, a developer and cybersecurity enthusiast focused on low-lev
       <h3>🎵 Music Player Simulation</h3>
       <p>A lightweight, CLI-based, and modular music player simulation modeling playback state and queue flow.</p>
       <p><strong>Tech:</strong> C</p>
-      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY.git">View Project &rarr;</a>
+      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY.git">FIRST SEMESTER &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔴🟡 Connect 4 Game</h3>
       <p>A clean, CLI-based implementation of <strong>Connect 4</strong> separating board state, win-detection logic, and turn flow for easy extension or AI integration.</p>
       <p><strong>Tech:</strong> C++</p>
-      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY.git">View Project &rarr;</a>
+      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY.git">SECOND SEMESTER &rarr;</a>
     </td>
   </tr>
   <tr>
@@ -108,6 +108,7 @@ I am **Mohsin Ali**, a developer and cybersecurity enthusiast focused on low-lev
       <h3>⚙️ C++ Data Structures</h3>
       <p>Hands-on implementations of arrays, stacks, queues, and foundational sorting algorithms.</p>
       <p><strong>Tech:</strong> C++</p>
+      <a href="https://github.com/MLOnE-wOlf/FAST-UNIVERSITY.git">THIRD SEMESTER &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h3>🚧 Upcoming Projects</h3>
