@@ -96,9 +96,10 @@ I am **Mohsin Ali**, a developer and cybersecurity enthusiast focused on low-lev
       <p><strong>Tech:</strong> HTML, CSS</p>
     </td>
     <td width="50%" valign="top">
-      <h3>💻 C Pattern Generator</h3>
-      <p>Console-based pattern generation and loop/logic exercises built to sharpen algorithmic thinking.</p>
-      <p><strong>Tech:</strong> C</p>
+      <h3>🎓 Student Result Portal</h3>
+      <p>The **Student Result Portal** is a desktop-based application developed using **Java and Java Swing**. It is designed to simplify the process of managing and accessing student academic results through a user-friendly graphical interface.
+</p>
+      <p><strong>Tech:</strong> JAVA, JAVA Swing</p>
     </td>
   </tr>
   <tr>
