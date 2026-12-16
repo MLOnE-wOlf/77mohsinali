@@ -92,8 +92,9 @@ I am **Mohsin Ali**, a developer and cybersecurity enthusiast focused on low-lev
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 HTML &amp; CSS Portfolio</h3>
-      <p>A responsive personal portfolio showcasing technical skills, academic work, and project highlights.</p>
-      <p><strong>Tech:</strong> HTML, CSS</p>
+      <p>A responsive personal portfolio showcasing technical skills, academic work, and project highlights. Work 
+      in progress </p>
+      <p><strong>Tech:</strong> HTML, CSS, Java Script</p>
     </td>
     <td width="50%" valign="top">
       <h3>🎓 Student Result Portal</h3>
